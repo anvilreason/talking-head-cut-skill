@@ -4,7 +4,7 @@
 >
 > 一套经过大量真实竖屏口播 A/B 波形实测打磨的 AI 剪辑工作流 Skill——覆盖**波形级呼吸感气口精剪**、**自然中文整句字幕**、**手机端防遮挡安全区**与**高密度交互 MG 动效**。开箱即用，直接复制即可赋能 ChatCut、Claude Code、Codex、Cursor 或任意 AI 剪辑 Agent。
 
-![Version](https://img.shields.io/badge/version-v4.4.0-black)
+![Version](https://img.shields.io/badge/version-v4.5.0-black)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Format](https://img.shields.io/badge/format-Agent%20Skill%20(SKILL.md)-green)
 
@@ -72,7 +72,7 @@ talking-head-cut-skill/
 ├── references/
 │   ├── pacing-and-waveform-guide.md         # 7 条气口量化黄金法则 & 4 大 AI 剪辑病灶对照
 │   └── mobile-safe-zone-and-mg.md           # 1080×1920 竖屏防遮挡安全区蓝图 & 逐帧验收清单
-├── CHANGELOG.md                             # 完整版本迭代日志（v2.0 → v4.4）
+├── CHANGELOG.md                             # 完整版本迭代日志（v2.0 → v4.5）
 ├── README.md                                # 使用说明
 └── LICENSE                                  # MIT 开源协议
 ```
@@ -83,6 +83,7 @@ talking-head-cut-skill/
 
 查看完整演进过程与每次升级细节，请阅读 [`CHANGELOG.md`](./CHANGELOG.md)。
 
+- **`v4.5.0`**：升级开头大字为「得意黑 + 亮黄/亮红（弃用纯白）+ 一次只出一行逐句闪现」；前 20 秒紧锣密鼓快推 + `1.10x` 稳健语速档 + 全文查重前置；全片每 10 秒 1 组轻量无进度条短卡 / 逐词单跳 / 可视化 MG + 配套 SFX；新增二次手剪后全轨自动重对齐与 25ms 波形级去重音闭环。
 - **`v4.4.0`**：升级「全片高密语义音效（SFX）」双轨体系（开场每 `1.2 - 2.0 秒` 1 处，正文升级至每 `5 - 10 秒` 1 处高频卡点 + 多轨错峰防碰撞）。
 - **`v4.3.0`**：新增「两段式字幕隔离与黄金开头大字」标准与双轨 SFX 体系。
 - **`v4.0.0`**：新增三段式人工确认闭环、自然中文整句字幕铁律、高留存 MG 动效规范与 SFX 提示音标准。
