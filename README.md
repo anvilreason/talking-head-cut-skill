@@ -4,7 +4,7 @@
 >
 > 一套经过大量真实竖屏口播 A/B 波形实测打磨的 AI 剪辑工作流 Skill——覆盖**波形级呼吸感气口精剪**、**自然中文整句字幕**、**手机端防遮挡安全区**与**高密度交互 MG 动效**。开箱即用，直接复制即可赋能 ChatCut、Claude Code、Codex、Cursor 或任意 AI 剪辑 Agent。
 
-![Version](https://img.shields.io/badge/version-v4.5.0-black)
+![Version](https://img.shields.io/badge/version-v4.6.0-black)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Format](https://img.shields.io/badge/format-Agent%20Skill%20(SKILL.md)-green)
 
