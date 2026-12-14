@@ -4,7 +4,7 @@
 >
 > 一套经过大量真实竖屏口播 A/B 波形实测打磨的 AI 剪辑工作流 Skill——覆盖**波形级呼吸感气口精剪**、**自然中文整句字幕**、**手机端防遮挡安全区**与**高密度交互 MG 动效**。开箱即用，直接复制即可赋能 ChatCut、Claude Code、Codex、Cursor 或任意 AI 剪辑 Agent。
 
-![Version](https://img.shields.io/badge/version-v5.0.0-black)
+![Version](https://img.shields.io/badge/version-v5.1.0-black)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Format](https://img.shields.io/badge/format-Agent%20Skill%20(SKILL.md)-green)
 
@@ -72,7 +72,7 @@ talking-head-cut-skill/
 ├── references/
 │   ├── pacing-and-waveform-guide.md         # 7 条气口量化黄金法则 & 4 大 AI 剪辑病灶对照
 │   └── mobile-safe-zone-and-mg.md           # 1080×1920 竖屏防遮挡安全区蓝图 & 逐帧验收清单
-├── CHANGELOG.md                             # 完整版本迭代日志（v2.0 → v5.0）
+├── CHANGELOG.md                             # 完整版本迭代日志（v2.0 → v5.1）
 ├── README.md                                # 使用说明
 └── LICENSE                                  # MIT 开源协议
 ```
@@ -83,6 +83,7 @@ talking-head-cut-skill/
 
 查看完整演进过程与每次升级细节，请阅读 [`CHANGELOG.md`](./CHANGELOG.md)。
 
+- **`v5.1.0`**：实战深化全链路——新增原片光影自适应配色、高对比度暖香槟金胶囊单行字幕（淘汰亮背景下裸纯白字）、开场超大字钩子、人物背后抠像巨字规范与**严禁底层推拉叠加 P0 隔离红线**、话题呼应全屏素材 + 右上角圆形画中画、重点密集商业科技 SFX，以及**剪辑收尾自动联网交付抖音 & 小红书实时热点爆款标题与话题标签**。
 - **`v5.0.0`**：全面升级商业科技全自动电影工作流——新增 `4:3` 4K 电影画幅与 60-30-10 杂志风体系、前置示波器自动电影调色与肤质保护、内置 Remotion 猛入缓停曲线与 `@remotion/motion-blur` 运动模糊红线、单机位 4K `120%` 伪双机位推镜节奏，以及录屏暗灰圆角投影 + `180% - 220%` 局部放大规范。
 - **`v4.7.0`**：确立 P0 红线——词级时间戳（`0.01s` 精度）±1 帧精确卡点与单句单卡话毕 `0.08s` 内立刻清场（双点抽帧验收）。
 - **`v4.5.0`**：升级开头大字为「得意黑 + 亮黄/亮红（弃用纯白）+ 一次只出一行逐句闪现」；前 20 秒紧锣密鼓快推 + `1.10x` 稳健语速档 + 全文查重前置；全片每 10 秒 1 组轻量无进度条短卡 / 逐词单跳 / 可视化 MG + 配套 SFX；新增二次手剪后全轨自动重对齐与 25ms 波形级去重音闭环。
