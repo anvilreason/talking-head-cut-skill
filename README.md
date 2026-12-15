@@ -4,7 +4,7 @@
 >
 > 一套经过大量真实竖屏口播 A/B 波形实测打磨的 AI 剪辑工作流 Skill——覆盖**波形级呼吸感气口精剪**、**自然中文整句字幕**、**手机端防遮挡安全区**与**高密度交互 MG 动效**。开箱即用，直接复制即可赋能 ChatCut、Claude Code、Codex、Cursor 或任意 AI 剪辑 Agent。
 
-![Version](https://img.shields.io/badge/version-v5.2.0-black)
+![Version](https://img.shields.io/badge/version-v5.3.0-black)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Format](https://img.shields.io/badge/format-Agent%20Skill%20(SKILL.md)-green)
 
@@ -72,7 +72,7 @@ talking-head-cut-skill/
 ├── references/
 │   ├── pacing-and-waveform-guide.md         # 7 条气口量化黄金法则 & 4 大 AI 剪辑病灶对照
 │   └── mobile-safe-zone-and-mg.md           # 1080×1920 竖屏防遮挡安全区蓝图 & 逐帧验收清单
-├── CHANGELOG.md                             # 完整版本迭代日志（v2.0 → v5.2）
+├── CHANGELOG.md                             # 完整版本迭代日志（v2.0 → v5.3）
 ├── README.md                                # 使用说明
 └── LICENSE                                  # MIT 开源协议
 ```
@@ -83,6 +83,7 @@ talking-head-cut-skill/
 
 查看完整演进过程与每次升级细节，请阅读 [`CHANGELOG.md`](./CHANGELOG.md)。
 
+- **`v5.3.0`**：回归极简高效——**全平台统一 `3:4` 竖屏主力画幅**（`1080 × 1440` / 4K `2160 × 2880`，取消硬写 `4:5` 与 `16:9` 双画幅强制拆分，单条时间轴一版直通抖音/小红书/视频号/快手/B 站，未来升级微单或显式指定时再按需切横屏）；完整保留 Storyblocks 4K B-roll 与 Epidemic Sound 分轨 BGM/母带 WAV SFX 商业正版 MCP 闭环，并将防裁切选片规范适配至 `3:4`。
 - **`v5.2.0`**：新增**双画幅同步交付工作流**（单项目同步剪出「竖版 `4:5` 全平台版 + 横版 `16:9` B 站/YouTube 版」双可预览时间轴，内容/动效/音频/B-roll/字幕完全一致，仅画幅与安全区自适应）+ **商业正版 MCP 素材库闭环**（优先接入 Storyblocks MCP 拉取 4K B-roll 与 Epidemic Sound MCP 拉取分轨 BGM/母带 WAV SFX）+ **【P0 铁律】双画幅 B-roll 多模态防裁切选片规范**（4K 横屏居中一鱼两吃、竖片 `Y` 轴位移防切头切手、严禁竖片硬裁给 16:9 横版）。
 - **`v5.1.0`**：实战深化全链路——新增原片光影自适应配色、高对比度暖香槟金胶囊单行字幕（淘汰亮背景下裸纯白字）、开场超大字钩子、人物背后抠像巨字规范与**严禁底层推拉叠加 P0 隔离红线**、话题呼应全屏素材 + 右上角圆形画中画、重点密集商业科技 SFX，以及**剪辑收尾自动联网交付抖音 & 小红书实时热点爆款标题与话题标签**。
 - **`v5.0.0`**：全面升级商业科技全自动电影工作流——新增 `4:3` 4K 电影画幅与 60-30-10 杂志风体系、前置示波器自动电影调色与肤质保护、内置 Remotion 猛入缓停曲线与 `@remotion/motion-blur` 运动模糊红线、单机位 4K `120%` 伪双机位推镜节奏，以及录屏暗灰圆角投影 + `180% - 220%` 局部放大规范。
