@@ -64,6 +64,17 @@ curl -fsSL https://raw.githubusercontent.com/anvilreason/talking-head-cut-skill/
 
 ---
 
+## 加入交流 · 孙睿彤 AI 创业俱乐部（2026 - 2027）
+
+> 一个人闷头摸索很慢，一群实践者每天交流才走得更远。  
+> 使用本 Skill 剪辑遇到问题，或想高频交流 **AI 剪辑技巧 / AI 与自媒体 / Codex · Claude · Gemini 实战 / 一人公司与 AI OPC**，欢迎扫码添加微信（备注 **「俱乐部」** 咨询入群）：
+
+<p align="center">
+  <img src="./assets/ai-club-poster.jpg" alt="孙睿彤 AI 创业俱乐部 2026-2027 扫码加微信" width="460" />
+</p>
+
+---
+
 ## 仓库目录结构
 
 ```text
