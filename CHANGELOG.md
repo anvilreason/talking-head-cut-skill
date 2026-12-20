@@ -6,6 +6,13 @@ All notable changes to **Talking-Head Cut Skill（口播精剪 Skill）** are do
 
 ---
 
+## [v6.1.0] - 2026-12-20
+
+### Added (Data-Driven Post-Production Backbone)
+- **新增「跨范式实测数据底盘硬约束」**：将全量视频留存与转粉实测规律沉淀为与 Motion-First 或任意后期风格解耦又深度耦合的 5 条底层铁律——① `0.0s - 4.0s` 强视觉锁屏（攻克 2s 跳出 <= 35% & 5s 完播 >= 42%）；② `15 - 20s` 强制节奏呼吸阀与 `< 60s` 短片 `3s` 一切；③ `00:25 - 00:40` 弹 `1.8s` 极简无声身份铭牌（绕开片尾 98% 流失，拉升吸粉率 >= 0.50%）；④ 中段 1 张「3 步可抄清单/账本对比卡」配 `1.5 - 3.3s` 静止阅读窗（锁死高收藏）；⑤ 严控短片 `90 - 150s` / 长片 `3.5 - 5 min` 片长纪律。
+
+---
+
 ## [v6.0.0] - 2026-12-20
 
 ### Major Paradigm Upgrade (Motion-First Full-Canvas 60fps Engine)
