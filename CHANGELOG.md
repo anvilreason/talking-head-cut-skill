@@ -6,6 +6,21 @@ All notable changes to **Talking-Head Cut Skill（口播精剪 Skill）** are do
 
 ---
 
+## [v6.2.0] - 2026-12-20
+
+### Added & Fixed (Zero-Flicker Deterministic 3D Architecture + Realistic Tech Craft + Full-Film Flicker Gate)
+- **【P0 工程排雷】彻底根治无头 Chromium 两大频闪与渲染错位缺陷**：
+  - **禁用多层 CSS `transform-style: preserve-3d` 卡片 DOM 堆叠**：实测 Chromium Blink/Skia 合成器在 3D 旋转舞台下挂载超过约 15 个带阴影/圆角的 3D `<div>` 会超出图层排序预算并每 3 到 4 帧随机丢图层频闪；全套 3D 多卡片阵列与立体脑网络改用 **纯数学 `Rx·Ry·Rz` 3D 透视矩阵投影 + 画家算法 Z 排序渲染进同一个扁平 `<svg>`**，实现 100% 确定性零丢层；
+  - **禁用大尺寸 PNG 上的 CSS `clipPath: inset(...)` + `filter: drop-shadow(...)` 混用**（会触发 ARM64 Skia GPU 纹理分块平铺损坏），扫描遮罩统一改为纯 `overflow: hidden` 容器裁切；
+  - **实体纸张防重影与顶栏防溢出**：大卡切入前先让旧小卡滑离清场，新大卡以 100% 不透明实体纸张滑入；标题交接设无缝重叠窗消除 2 帧断档闪黑；滚动窗口内容区强制 `overflow: hidden`。
+- **【P0 质量门禁】新增全片逐帧自动化频闪门禁（1-Frame & 2-Frame Flicker Gate）**：每条成片最终编码后强制解码全部 60fps 帧检测黑帧与 1 帧/2 帧丢层回弹，确认 **`0` 帧异常丢层频闪** 并核验连续单帧条后方可交付。
+- **【写实科技与游戏手感升级】**：
+  - 确立 **首帧露脸 + 约 30% 满屏真人 + 50% - 60% 写实科技/精密 CAD/1:1 真实软件 UI 动效 + 10% - 20% 零重复无进度条活态商业 B-Roll** 黄金配比，彻底告别廉价卡通插画与占屏 70% 的生硬静态实物大图；
+  - 软件交互（macOS 文档 / 聊天软件 / AI 客户端 / 官方订阅页）强制采用**逐字离散蹦出 + 真实机械键盘 1 字对 1 键音采样 + 回车重击音效 + 瞬态微震屏**，同时核验官方原版 App 图标与全称；
+  - 新增 **跨平台 OCR 去平台品牌字样红线**：模拟短视频信息流与转发卡允许保留真实界面结构，但画面内严禁出现具体分发平台品牌字样（改用「短视频」「推荐视频」「SHORT VIDEO」等中性词），严禁假闪烁 `REC/LIVE` 红点。
+
+---
+
 ## [v6.1.0] - 2026-12-20
 
 ### Added (Data-Driven Post-Production Backbone)
