@@ -6,6 +6,17 @@ All notable changes to **Talking-Head Cut Skill（口播精剪 Skill）** are do
 
 ---
 
+## [v6.5.0] - 2026-12-25
+
+### Added & Upgraded (Zero-B-roll Default + Overhead Large Transparent Typography + Zero-Lag 4K Prebaked Pipeline + Word-Sync & PiP Code Gates)
+- **默认零 B-roll × 真人全景开场 + 头顶超大透明字**：常规方法论/实操口播默认 `0` 秒空镜 B-roll，开头直接真人全景 + 左肩无框铭牌 + 头顶超大纯透明大字（4K `130px - 196px`），主动识别全片 5 - 10 处重要观点打头顶大字；案例全用言出法随直观动效呈现，严禁为凑指标硬塞简陋抽象 3D。
+- **模式 A/B 真人全景均永久禁底框与斜向横划线**：彻底封杀真人画面上的白底卡片框、棕色底框、实心底盒与丑陋斜向删除横线。
+- **大众直觉化红线 + 真实桌面打字机提示词范式**：非编程主题禁用代码风卡片与单调进度条、禁编造未提小时数（改 `1st / 2nd / 3rd` 自上而下）；沉淀「真实桌面建文件夹 + Agent 对话框逐字敲提示词（配键盘声 + 可截图照抄）」标准范式。
+- **保画质 ChatCut 零卡顿工程规范（严禁降预览分辨率 `1/2` / `1/4`）**：暗灰动态背景墙预烘焙为 **4K ProRes 422 HQ 循环母版**，禁同帧叠双层未烘焙 4K 实时 MG；全屏不透明动效遮挡区间屏蔽底层 `V1` 视频解码（保完整 `A1` 音频及圆窗过渡前后 15 帧安全重叠），100% 零画质损失解决预览卡顿。
+- **词级言出法随 + 圆窗几何硬防线**：动效与子项入点锁定实录发声词（提前 `<= 0.5s` / 滞后 `<= 0.3s`）；圆窗原生比例偏差 `<= 1.5%`、回全屏末帧坐标对齐 `V1` 误差 `<= 2px`；成片码率坚守 `>= 30 Mbps`。
+
+---
+
 ## [v6.4.0] - 2026-12-22
 
 ### Added & Upgraded (Unified Brand Marquee Backdrop + True Living Motion + Bidirectional Zero-Distortion Circle PiP + Restrained Audio & Seamless Cut Gate)
